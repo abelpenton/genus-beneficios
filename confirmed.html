@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genius — Simulacro de phishing</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #fef9c3;
+      color: #0f172a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+      max-width: 520px;
+      width: 100%;
+      padding: 40px 36px;
+      text-align: center;
+    }
+
+    .brand {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    .brand span { color: #3b82f6; }
+
+    .icon { font-size: 3.5rem; margin-bottom: 16px; display: block; }
+
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #b45309;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: #475569;
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+
+    .alert-box {
+      background: #fef3c7;
+      border: 1.5px solid #f59e0b;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 24px 0;
+      text-align: left;
+      font-size: 0.88rem;
+      color: #92400e;
+      line-height: 1.6;
+    }
+
+    .alert-box strong { display: block; margin-bottom: 6px; font-size: 0.95rem; }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    ul li { margin-bottom: 6px; }
+
+    .footer-note {
+      margin-top: 24px;
+      font-size: 0.78rem;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <span class="brand">Genius<span>.</span></span>
+    <span class="icon">⚠️</span>
+    <h1>Esto fue un simulacro de phishing</h1>
+    <p>
+      Hiciste clic en un link de prueba enviado por el equipo de Genius.
+      <strong>No hay beneficio real</strong> — este ejercicio tiene como objetivo entrenar al equipo
+      para identificar correos y mensajes de phishing.
+    </p>
+
+    <div class="alert-box">
+      <strong>¿Qué señales debías haber notado?</strong>
+      <ul>
+        <li>El mensaje generaba urgencia ("válido hasta el 25 de abril").</li>
+        <li>No tenía un remitente verificable con dominio oficial.</li>
+        <li>La URL no correspondía a un dominio interno de Genius.</li>
+        <li>Te pedía hacer clic sin más contexto ni firma clara.</li>
+      </ul>
+    </div>
+
+    <p>
+      Tu respuesta fue registrada. Próximamente el equipo de seguridad compartirá
+      los resultados del simulacro y recursos para mejorar la detección de amenazas.
+    </p>
+
+    <p class="footer-note">Genius Agency · Ejercicio interno de seguridad · No compartir fuera del equipo.</p>
+  </div>
+
+</body>
+</html>
