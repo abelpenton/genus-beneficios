@@ -122,7 +122,7 @@
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          team: team,
+          teamId: team,
           event: 'page_view',
           timestamp: new Date().toISOString(),
           referrer: document.referrer || null
