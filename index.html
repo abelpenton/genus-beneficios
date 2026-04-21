@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Genius — Nuevo beneficio para el equipo 🎉</title>
+  <title>Genius — Simulacro de phishing</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: #f0f2f5;
+      background: #fef9c3;
       color: #0f172a;
       min-height: 100vh;
       display: flex;
@@ -23,105 +23,60 @@
       background: #fff;
       border-radius: 16px;
       box-shadow: 0 4px 24px rgba(0,0,0,0.10);
-      max-width: 480px;
+      max-width: 520px;
       width: 100%;
       padding: 40px 36px;
       text-align: center;
     }
 
     .brand {
-      font-size: 1.4rem;
+      font-size: 1.3rem;
       font-weight: 900;
       color: #0f172a;
       letter-spacing: -0.02em;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
       display: block;
     }
 
     .brand span { color: #3b82f6; }
 
-    .icon {
-      font-size: 3.2rem;
-      margin-bottom: 16px;
-      display: block;
-    }
+    .icon { font-size: 3.5rem; margin-bottom: 16px; display: block; }
 
     h1 {
-      font-size: 1.45rem;
+      font-size: 1.4rem;
       font-weight: 800;
-      color: #0f172a;
+      color: #b45309;
       margin-bottom: 12px;
-      line-height: 1.3;
     }
 
-    .subtitle {
+    p {
       font-size: 0.95rem;
       color: #475569;
-      line-height: 1.6;
-      margin-bottom: 28px;
+      line-height: 1.65;
+      margin-bottom: 16px;
     }
 
-    .highlight {
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
+    .alert-box {
+      background: #fef3c7;
+      border: 1.5px solid #f59e0b;
       border-radius: 10px;
-      padding: 16px 20px;
-      margin-bottom: 28px;
-      font-size: 0.9rem;
-      color: #1e40af;
-      line-height: 1.5;
+      padding: 18px 20px;
+      margin: 24px 0;
+      text-align: left;
+      font-size: 0.88rem;
+      color: #92400e;
+      line-height: 1.6;
     }
 
-    .btn {
-      display: inline-block;
-      background: #3b82f6;
-      color: #fff;
-      font-weight: 700;
-      font-size: 0.95rem;
-      padding: 14px 32px;
-      border-radius: 8px;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
-      width: 100%;
-      transition: background 0.2s;
-    }
+    .alert-box strong { display: block; margin-bottom: 6px; font-size: 0.95rem; }
 
-    .btn:hover { background: #2563eb; }
+    ul { padding-left: 20px; margin-top: 8px; }
+    ul li { margin-bottom: 6px; }
 
     .footer-note {
-      margin-top: 20px;
+      margin-top: 24px;
       font-size: 0.78rem;
       color: #94a3b8;
-    }
-
-    .spinner {
-      display: none;
-      width: 20px;
-      height: 20px;
-      border: 2px solid #fff;
-      border-top-color: transparent;
-      border-radius: 50%;
-      animation: spin 0.7s linear infinite;
-      margin: 0 auto;
-    }
-
-    @keyframes spin { to { transform: rotate(360deg); } }
-
-    /* Success state */
-    .success-msg {
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .success-icon { font-size: 2.8rem; }
-
-    .success-text {
-      font-size: 1rem;
-      color: #16a34a;
-      font-weight: 600;
     }
   </style>
 </head>
@@ -129,69 +84,51 @@
 
   <div class="card">
     <span class="brand">Genius<span>.</span></span>
-    <span class="icon">🎁</span>
-    <h1>¡Tenés un beneficio disponible!</h1>
-    <p class="subtitle">
-      El equipo de People de Genius habilitó un nuevo beneficio exclusivo para vos.
-      Hacé clic para reclamarlo antes de que expire.
+    <span class="icon">⚠️</span>
+    <h1>Esto fue un simulacro de phishing</h1>
+    <p>
+      Hiciste clic en un link de prueba enviado por el equipo de Genius.
+      <strong>No hay ningún beneficio real</strong> — este ejercicio tiene como objetivo
+      entrenar al equipo para identificar correos y mensajes de phishing.
     </p>
-    <div class="highlight">
-      📅 <strong>Válido hasta el 25 de abril de 2026.</strong><br>
-      Solo disponible para miembros activos del equipo Genius.
+
+    <div class="alert-box">
+      <strong>¿Qué señales debías haber notado?</strong>
+      <ul>
+        <li>No tenía un remitente verificable con dominio oficial.</li>
+        <li>El nombre del dominio era sospechoso y no correspondía a ningún dominio oficial de Genius.</li>
+        <li>Esta página no es de idforideas ni de Genius — cualquiera puede crear una página con esta apariencia.</li>
+        <li>Genius nunca comunicó por ningún canal oficial la existencia de este beneficio.</li>
+        <li>Nunca se habló de beneficios ni cambios salariales por este medio.</li>
+        <li>Te pedía hacer clic sin más contexto ni firma clara.</li>
+      </ul>
     </div>
-    <button class="btn" id="claimBtn" onclick="claimBenefit()">
-      Reclamar beneficio
-    </button>
-    <p class="footer-note">Enviado por el equipo de People &amp; Cultura · Genius Agency</p>
+
+    <p>
+      Tu respuesta fue registrada. Próximamente el equipo compartirá
+      los resultados del simulacro y recursos para mejorar la detección de amenazas.
+    </p>
+
+    <p class="footer-note">Genius Agency · Ejercicio interno de seguridad · No compartir fuera del equipo.</p>
   </div>
 
   <script>
-    // Extract userId from URL query params
-    function getParam(name) {
-      const params = new URLSearchParams(window.location.search);
-      return params.get(name);
-    }
-
-    // Fire tracking ping as soon as page loads
     (function trackPageLoad() {
-      const team = getParam('team');
+      const params = new URLSearchParams(window.location.search);
+      const team = params.get('team');
       if (!team) return;
 
       fetch('https://api.idforideas.com/api/fhishing-test', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          teamId: team,
+          team: team,
           event: 'page_view',
           timestamp: new Date().toISOString(),
           referrer: document.referrer || null
         })
-      }).catch(() => { /* silent — don't alert the user */ });
+      }).catch(() => { /* silent */ });
     })();
-
-    function claimBenefit() {
-      const team = getParam('team');
-      const btn = document.getElementById('claimBtn');
-
-      btn.disabled = true;
-      btn.innerHTML = '<div class="spinner" style="display:inline-block"></div>';
-
-      // Fire click event
-      fetch('https://api.idforideas.com/api/fhishing-test', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          teamId: team,
-          event: 'cta_click',
-          timestamp: new Date().toISOString(),
-          referrer: document.referrer || null
-        })
-      })
-        .catch(() => { /* silent */ })
-        .finally(() => {
-          window.location.href = 'confirmed.html';
-        });
-    }
   </script>
 
 </body>
